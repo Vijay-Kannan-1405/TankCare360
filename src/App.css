@@ -1,0 +1,347 @@
+/* ---- Brand Palette (from TankCare360 logo) ---- */
+/* Navy Blue #1B3A6B | Nature Green #4CAF50 | Water Blue #2B9FD9 */
+
+:root {
+  color-scheme: light;
+
+  /* Primary: deep navy */
+  --ion-color-primary: #1B3A6B;
+  --ion-color-primary-rgb: 27, 58, 107;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #152d54;
+  --ion-color-primary-tint: #2d5192;
+
+  /* Brand accent colors */
+  --tc-green: #4CAF50;
+  --tc-green-light: #e8f5e9;
+  --tc-blue: #2B9FD9;
+  --tc-blue-light: #e3f3fb;
+  --tc-navy: #1B3A6B;
+  --tc-navy-light: #e8edf5;
+
+  --ion-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ion-background-color: #f4f6fa;
+  --ion-background-color-rgb: 244, 246, 250;
+  --ion-text-color: #1a1a2e;
+  --ion-text-color-rgb: 26, 26, 46;
+  --ion-item-background: #ffffff;
+  --ion-card-background: #ffffff;
+  --ion-toolbar-background: var(--ion-color-primary);
+  --ion-tab-bar-background: #ffffff;
+}
+
+/* Force light mode — override any system dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+    --ion-background-color: #f4f6fa;
+    --ion-background-color-rgb: 244, 246, 250;
+    --ion-text-color: #1a1a2e;
+    --ion-text-color-rgb: 26, 26, 46;
+    --ion-item-background: #ffffff;
+    --ion-card-background: #ffffff;
+    --ion-tab-bar-background: #ffffff;
+    --ion-color-step-50: #f2f2f2;
+    --ion-color-step-100: #e6e6e6;
+    --ion-color-step-150: #d9d9d9;
+    --ion-color-step-200: #cccccc;
+    --ion-color-step-250: #bfbfbf;
+    --ion-color-step-300: #b3b3b3;
+    --ion-color-step-350: #a6a6a6;
+    --ion-color-step-400: #999999;
+    --ion-color-step-450: #8c8c8c;
+    --ion-color-step-500: #808080;
+    --ion-color-step-550: #737373;
+    --ion-color-step-600: #666666;
+    --ion-color-step-650: #595959;
+    --ion-color-step-700: #4d4d4d;
+    --ion-color-step-750: #404040;
+    --ion-color-step-800: #333333;
+    --ion-color-step-850: #262626;
+    --ion-color-step-900: #191919;
+    --ion-color-step-950: #0d0d0d;
+  }
+}
+
+ion-tab-bar {
+  --background: #ffffff;
+  border-top: 1px solid #e4e8f0;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -2px 10px rgba(27, 58, 107, 0.08);
+}
+
+ion-tab-button {
+  --color: #8a9ab5;
+  --color-selected: var(--tc-navy);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* ---- Cards ---- */
+ion-card {
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(27, 58, 107, 0.07);
+  margin-bottom: 12px;
+  border: 1px solid #e4e8f0;
+  background: #ffffff;
+}
+
+ion-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* ---- Segment tabs ---- */
+ion-segment {
+  --background: #f0f0f0;
+  border-radius: 10px;
+  margin: 4px 12px;
+  padding: 2px;
+}
+
+ion-segment-button {
+  --border-radius: 8px;
+  --indicator-color: var(--ion-color-primary);
+  --color-checked: #ffffff;
+  --color: #555;
+  --indicator-box-shadow: none;
+  font-weight: 500;
+  font-size: 13px;
+  min-height: 34px;
+  text-transform: none;
+}
+
+/* ---- Searchbar ---- */
+ion-searchbar {
+  --border-radius: 10px;
+  --background: #f5f5f5;
+  --box-shadow: none;
+  padding: 4px 8px !important;
+}
+
+/* ---- Action Sheet ---- */
+.action-sheet-selected {
+  color: var(--ion-color-primary) !important;
+  font-weight: 600 !important;
+}
+
+/* ---- Chips ---- */
+ion-chip {
+  --background: #f5f5f5;
+  border-radius: 20px;
+  font-weight: 500;
+  height: 30px;
+}
+
+/* ---- Sort chips area ---- */
+.sort-chips-area {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sort-chips-area::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---- Buttons ---- */
+ion-button {
+  --border-radius: 10px;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* ---- Summary cards (dashboard) ---- */
+.summary-card {
+  flex: 1 0 0;
+  border-radius: 12px;
+  padding: 14px 12px;
+  text-align: center;
+  min-width: 90px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card .summary-icon {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.summary-card .summary-label {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 2px;
+}
+
+.summary-card .summary-value {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.summary-card.revenue {
+  background: var(--tc-green-light);
+  border-top: 3px solid var(--tc-green);
+}
+
+.summary-card.litres {
+  background: var(--tc-blue-light);
+  border-top: 3px solid var(--tc-blue);
+}
+
+.summary-card.discount {
+  background: var(--tc-navy-light);
+  border-top: 3px solid var(--tc-navy);
+}
+
+/* ---- Delivery card ---- */
+.delivery-card {
+  border-radius: 14px !important;
+  margin: 8px 16px !important;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+}
+
+.delivery-card.upcoming {
+  border-left: 4px solid var(--tc-green) !important;
+}
+
+.delivery-card.completed {
+  border-left: 4px solid #92949c !important;
+  opacity: 0.88;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.customer-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.customer-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.customer-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.customer-mobile {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.delivery-card ion-card-content {
+  padding: 14px 16px !important;
+}
+
+.delivery-card .stats-row {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f6fa;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+
+.delivery-card .stat {
+  text-align: center;
+  flex: 1;
+}
+
+.delivery-card .stat .stat-label {
+  font-size: 10px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin-bottom: 2px;
+}
+
+.delivery-card .stat .stat-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---- Call + Invoice action row ---- */
+.card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #f0f2f7;
+  gap: 6px;
+}
+
+.card-actions-right {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.call-btn {
+  --color: var(--tc-blue);
+  --border-color: var(--tc-blue);
+  --border-radius: 8px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.invoice-btn {
+  --color: var(--tc-navy);
+  --border-color: var(--tc-navy);
+  --border-radius: 8px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---- Bill summary in entry page ---- */
+.bill-summary {
+  background: linear-gradient(135deg, var(--tc-blue-light) 0%, var(--tc-green-light) 100%);
+  border-radius: 14px;
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #d8eaf7;
+}
+
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.bill-row.total {
+  border-top: 1px solid #c8d8ea;
+  padding-top: 10px;
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--tc-navy);
+}
+
+/* ---- Config page ---- */
+.config-icon {
+  font-size: 48px;
+  color: var(--ion-color-primary);
+  margin-bottom: 8px;
+}
